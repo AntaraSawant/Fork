@@ -1,0 +1,7 @@
+Here are some checkout commands:
+
+1. git checkout branch_name
+
+2. git checkout -b brnach_name
+
+3. git checkout commit_hash
